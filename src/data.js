@@ -7,8 +7,8 @@ export const profile = {
   email: "Sherif.taha.hamed@gmail.com",
   github: "https://github.com/sherifftaha",
   // Leave empty to hide the matching button until the link or file is ready.
-  linkedin: "",
-  cv: "",
+  linkedin: "https://www.linkedin.com/in/sherifhassan2",
+  cv: "/Sherif-Taha-CV.pdf",
 };
 
 export const navLinks = [
@@ -20,9 +20,9 @@ export const navLinks = [
 
 export const label = [
   { term: "Role", value: "Functional Consultant & Developer" },
-  { term: "Versions", value: "Odoo 17 / 18, Odoo.sh" },
+  { term: "Versions", value: "Odoo 18 & 20, Odoo.sh" },
   { term: "Builds with", value: "Python, XML" },
-  { term: "Training", value: "B.Pharm (Clinical) · ITI (RPA & BA)" },
+  { term: "Training", value: "B.Pharm · ITI diploma in BA & automation" },
   { term: "Location", value: "Cairo, Egypt" },
 ];
 
@@ -96,19 +96,21 @@ export const caseStudies = [
   },
   {
     tag: "Implementation project",
-    status: "Demo",
-    title: "Odoo implementation demo for a coffee roastery",
-    client: "Coffee roastery · standard Odoo, no custom code",
+    status: "Oct 2026",
+    title: "Full Odoo implementation for a multi-branch coffee roastery",
+    client: "Odoo 20 · central warehouse and two branches · 9 user roles",
     problem:
-      "A roastery scenario needed to go from documented current state to a working Odoo setup, using standard features only.",
+      "The business had no accounting and no view of each branch's profit. Roasting, blending, branch supply and sales all ran on separate, manual processes.",
     work: [
-      "Worked from current-state, target-state and implementation-plan documents",
-      "Modelled products with variants and a kit recipe, with raw materials from separate suppliers",
-      "Configured purchasing, sales, accounting journals and a second user for approvals",
+      "Purchasing: owner approval on every order, lot and expiry tracking (FEFO), 3-way matching, payment and bank reconciliation",
+      "Manufacturing: roasting orders with yield loss, and blend recipes that open automatically when a branch requests a blend, so no blend is stocked",
+      "Inventory and point of sale: branch resupply through a transit location, min/max reordering, one register per branch with cashier and manager roles, cash in EGP, USD and EUR",
+      "Accounting: per-branch revenue and cost of goods sold through fiscal positions and analytic distribution, giving a profit and loss column per branch with no manual tagging",
+      "Documented the gaps between standard Odoo and the business process, with a proposed fix for each",
     ],
     result:
-      "A working end-to-end setup, from buying beans to selling a finished cup, that can be walked through with the business owner screen by screen.",
-    stack: ["Odoo Online", "Sales", "Purchase", "Inventory", "Accounting"],
+      "Mapped from the to-be process to a working end-to-end setup: purchase, roast, blend, resupply, sell and report profit per branch.",
+    stack: ["Odoo 20", "Purchase", "Manufacturing", "Inventory", "Point of Sale", "Accounting"],
   },
 ];
 
@@ -116,8 +118,8 @@ export const experience = [
   {
     period: "May 2026 – Present",
     title: "Odoo Consultant & Developer",
-    place: "Independent",
-    text: "Focused on Odoo since May 2026, combining structured study of the core apps with paid client work: requirements, configuration, custom modules, themes and B2B portals.",
+    place: "Freelance · Remote",
+    text: "Focused on Odoo since May 2026: end-to-end implementations, custom modules and themes, and a B2B wholesale portal built and maintained for BlueBee as a freelancer.",
   },
   {
     period: "Oct 2020 – Present",
@@ -140,31 +142,36 @@ export const experience = [
 ];
 
 export const education = [
-  { title: "Information Technology Institute (ITI)", text: "RPA & Business Analysis track" },
-  { title: "Bachelor of Pharmacy (Clinical Pharmacy)", text: "Faculty of Pharmacy, Mansoura University · 2017" },
+  { title: "Postgraduate Diploma in Business Analysis & Intelligent Automation Development", text: "Information Technology Institute (ITI), Mansoura University · 2025" },
+  { title: "Bachelor of Pharmacy (Clinical Pharmacy)", text: "Faculty of Pharmacy, Mansoura University · 2012 – 2017" },
 ];
 
 export const skills = [
   {
-    group: "Odoo",
+    group: "Odoo functional",
     primary: true,
-    items: ["Sales", "Purchase", "Inventory", "Accounting", "Website & eCommerce", "Studio", "Odoo.sh"],
+    items: ["Purchase", "Inventory (multi-warehouse, routes, lots & expiry)", "Manufacturing", "Point of Sale", "Accounting (analytic, fiscal positions, reconciliation)", "Loyalty", "Users & access rights"],
   },
   {
-    group: "Development",
-    items: ["Python", "XML / QWeb", "JavaScript", "React", "Git"],
+    group: "Odoo development",
+    primary: true,
+    items: ["Python", "XML", "Custom modules & themes", "Integrations", "Scheduled actions", "Odoo.sh"],
   },
   {
-    group: "Business analysis",
-    items: ["Requirements gathering", "Process mapping", "User flows", "Documentation"],
+    group: "Analysis & automation",
+    items: ["Business analysis", "Process mapping", "Requirements", "UML", "Agile", "RPA (UiPath)"],
   },
   {
-    group: "Automation & data",
-    items: ["RPA", "Excel", "Data analysis"],
+    group: "Web & data",
+    items: ["JavaScript", "TypeScript", "React", "Angular", "Node.js", ".NET Core", "SQL Server", "MongoDB"],
+  },
+  {
+    group: "Tools",
+    items: ["Git", "Jira", "VS Code", "Figma", "Excel"],
   },
   {
     group: "Languages",
-    items: ["Arabic (native)", "English"],
+    items: ["Arabic (native)", "English (proficient)"],
   },
 ];
 
