@@ -22,7 +22,7 @@ export const label = [
   { term: "Role", value: "Functional Consultant & Developer" },
   { term: "Versions", value: "Odoo 17 / 18, Odoo.sh" },
   { term: "Builds with", value: "Python, XML" },
-  { term: "Training", value: "Pharmacy · ITI (RPA & BA)" },
+  { term: "Training", value: "B.Pharm (Clinical) · ITI (RPA & BA)" },
   { term: "Location", value: "Cairo, Egypt" },
 ];
 
@@ -95,10 +95,10 @@ export const caseStudies = [
     stack: ["Process analysis", "Automation", "Excel", "Healthcare"],
   },
   {
-    tag: "Implementation exercise",
+    tag: "Implementation project",
     status: "Demo",
     title: "Odoo implementation demo for a coffee roastery",
-    client: "Assessed exercise with a simulated client",
+    client: "Coffee roastery · standard Odoo, no custom code",
     problem:
       "A roastery scenario needed to go from documented current state to a working Odoo setup, using standard features only.",
     work: [
@@ -107,17 +107,17 @@ export const caseStudies = [
       "Configured purchasing, sales, accounting journals and a second user for approvals",
     ],
     result:
-      "An end-to-end demo on standard Odoo with no custom code, built to be presented as a client walkthrough.",
+      "A working end-to-end setup, from buying beans to selling a finished cup, that can be walked through with the business owner screen by screen.",
     stack: ["Odoo Online", "Sales", "Purchase", "Inventory", "Accounting"],
   },
 ];
 
 export const experience = [
   {
-    period: "2024 – Present",
+    period: "May 2026 – Present",
     title: "Odoo Consultant & Developer",
     place: "Independent",
-    text: "Building on Odoo since 2024, with paid client work since 2026: requirements, configuration, custom modules, themes and B2B portals.",
+    text: "Focused on Odoo since May 2026, combining structured study of the core apps with paid client work: requirements, configuration, custom modules, themes and B2B portals.",
   },
   {
     period: "Oct 2020 – Present",
@@ -141,7 +141,7 @@ export const experience = [
 
 export const education = [
   { title: "Information Technology Institute (ITI)", text: "RPA & Business Analysis track" },
-  { title: "Pharmacy degree", text: "Followed by hospital and community practice" },
+  { title: "Bachelor of Pharmacy (Clinical Pharmacy)", text: "Faculty of Pharmacy, Mansoura University · 2017" },
 ];
 
 export const skills = [
