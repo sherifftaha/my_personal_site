@@ -16,6 +16,20 @@
   :focus-visible {
     @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-paper;
   }
+  /* Arabic: letter-spacing breaks joined letters, and the script needs more line height. */
+  html[lang="ar"] body * {
+    letter-spacing: 0 !important;
+  }
+  html[lang="ar"] h1 {
+    line-height: 1.4;
+  }
+  html[lang="ar"] h2,
+  html[lang="ar"] h3 {
+    line-height: 1.5;
+  }
+  html[lang="ar"] body {
+    line-height: 1.8;
+  }
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;

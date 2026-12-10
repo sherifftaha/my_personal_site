@@ -15,8 +15,9 @@ module.exports = {
         plum: "#7a4a6d",
       },
       fontFamily: {
-        sans: ['"IBM Plex Sans"', "system-ui", "sans-serif"],
-        mono: ['"IBM Plex Mono"', "ui-monospace", "monospace"],
+        // Latin glyphs come from IBM Plex Sans, Arabic glyphs fall through to IBM Plex Sans Arabic.
+        sans: ['"IBM Plex Sans"', '"IBM Plex Sans Arabic"', "system-ui", "sans-serif"],
+        mono: ['"IBM Plex Mono"', '"IBM Plex Sans Arabic"', "ui-monospace", "monospace"],
       },
       boxShadow: {
         card: "0 12px 32px -18px rgba(27, 41, 39, 0.25)",

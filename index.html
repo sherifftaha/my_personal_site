@@ -10,9 +10,26 @@
     <meta property="og:description" content="The right system, prescribed for how your business works. Odoo analysis, implementation and custom development." />
     <meta property="og:type" content="website" />
     <meta name="theme-color" content="#f7f8f6" />
+    <link rel="alternate" hreflang="en" href="https://sherif-taha.netlify.app/?lang=en" />
+    <link rel="alternate" hreflang="ar" href="https://sherif-taha.netlify.app/?lang=ar" />
+    <script>
+      // Set language and direction before the first paint, using the same order as src/i18n.jsx.
+      (function () {
+        var lang = new URLSearchParams(location.search).get("lang");
+        if (lang !== "ar" && lang !== "en") {
+          try { lang = localStorage.getItem("lang"); } catch (e) { lang = null; }
+        }
+        if (lang !== "ar" && lang !== "en") {
+          var codes = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+          lang = codes.some(function (c) { return c && c.toLowerCase().indexOf("ar") === 0; }) ? "ar" : "en";
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>
