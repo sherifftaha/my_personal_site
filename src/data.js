@@ -17,7 +17,7 @@ const en = {
   },
   name: "Sherif Taha",
   role: "Odoo Functional Consultant & Developer",
-  location: "Cairo, Egypt",
+  location: "Mansoura, Egypt · open to work in Cairo",
   ui: {
     switchTo: "عربي",
     switchLabel: "اقرأ الموقع بالعربية",
@@ -40,8 +40,6 @@ const en = {
       "I spent years in hospital pharmacy, where a wrong process has real consequences. I bring the same care to Odoo: diagnose first, then configure, then build the custom modules myself.",
     primary: "See case studies",
     secondary: "Get in touch",
-    labelTitle: "PROFILE LABEL",
-    labelNo: "No. 001",
     labelUse: "Use: requirements → implementation → custom development",
     labelAria: "Profile summary",
   },
@@ -50,7 +48,7 @@ const en = {
     { term: "Versions", value: "Odoo 18 & 20, Odoo.sh" },
     { term: "Builds with", value: "Python, XML" },
     { term: "Training", value: "B.Pharm · ITI diploma in BA & automation" },
-    { term: "Location", value: "Cairo, Egypt" },
+    { term: "Location", value: "Mansoura, Egypt · open to work in Cairo" },
   ],
 
   servicesSection: {
@@ -136,12 +134,12 @@ const en = {
       stack: ["Process analysis", "Automation", "Excel", "Healthcare"],
     },
     {
-      tag: "Implementation project",
+      tag: "Training case study",
       status: "Oct 2026",
       title: "Full Odoo implementation for a multi-branch coffee roastery",
-      client: "Odoo 20 · central warehouse and two branches · 9 user roles",
+      client: "30-day Odoo functional training, with management acting as the client · Odoo 20 · central warehouse and two branches · 9 user roles",
       problem:
-        "The business had no accounting and no view of each branch's profit. Roasting, blending, branch supply and sales all ran on separate, manual processes.",
+        "In the case, the business had no accounting and no view of each branch's profit. Roasting, blending, branch supply and sales all ran on separate, manual processes.",
       work: [
         "Purchasing: owner approval on every order, lot and expiry tracking (FEFO), 3-way matching, payment and bank reconciliation",
         "Manufacturing: roasting orders with yield loss, and blend recipes that open automatically when a branch requests a blend, so no blend is stocked",
@@ -150,7 +148,7 @@ const en = {
         "Documented the gaps between standard Odoo and the business process, with a proposed fix for each",
       ],
       result:
-        "Mapped from the to-be process to a working end-to-end setup: purchase, roast, blend, resupply, sell and report profit per branch.",
+        "Taken from the to-be process to a working end-to-end setup and presented to management as the client: purchase, roast, blend, resupply, sell and report profit per branch.",
       stack: ["Odoo 20", "Purchase", "Manufacturing", "Inventory", "Point of Sale", "Accounting"],
     },
   ],
@@ -167,7 +165,7 @@ const en = {
       period: "May 2026 – Present",
       title: "Odoo Consultant & Developer",
       place: "Freelance · Remote",
-      text: "Focused on Odoo since May 2026: end-to-end implementations, custom modules and themes, and a B2B wholesale portal built and maintained for BlueBee as a freelancer.",
+      text: "Focused on Odoo since May 2026: a B2B wholesale portal with custom modules and an Arabic-first theme, built and maintained for BlueBee as a freelancer, and a full end-to-end implementation as a training case study.",
     },
     {
       period: "Oct 2020 – Present",
@@ -254,13 +252,13 @@ const en = {
 
 const ar = {
   meta: {
-    title: "شريف طه | مستشار ومطوّر Odoo",
+    title: "شريف طه | مستشار تطبيق ومطوّر Odoo",
     description:
-      "شريف طه مستشار ومطوّر Odoo بخلفية في الصيدلة: تحليل المتطلبات، وتطبيق Odoo، وتطوير الموديولات الخاصة.",
+      "شريف طه مستشار تطبيق ومطوّر Odoo بخلفية في الصيدلة: تحليل المتطلبات، وتطبيق Odoo، وتطوير الموديولات الخاصة.",
   },
   name: "شريف طه",
-  role: "مستشار ومطوّر Odoo",
-  location: "القاهرة، مصر",
+  role: "مستشار تطبيق ومطوّر Odoo",
+  location: "المنصورة، مصر · متاح للعمل في القاهرة",
   ui: {
     switchTo: "English",
     switchLabel: "Read this site in English",
@@ -283,17 +281,15 @@ const ar = {
       "عملتُ سنوات في صيدلة المستشفيات، حيث يكون لأي خطأ في الإجراءات عواقب حقيقية. وأنقل الدقة نفسها إلى Odoo: أشخّص أولًا، ثم أضبط النظام، ثم أبني الموديولات الخاصة بنفسي.",
     primary: "اطّلع على دراسات الحالة",
     secondary: "تواصل معي",
-    labelTitle: "بطاقة تعريف",
-    labelNo: "رقم 001",
     labelUse: "الاستخدام: تحليل المتطلبات ← التطبيق ← التطوير الخاص",
     labelAria: "ملخص الملف الشخصي",
   },
   label: [
-    { term: "الدور", value: "استشاري وظيفي ومطوّر" },
+    { term: "الدور", value: "مستشار تطبيق ومطوّر" },
     { term: "الإصدارات", value: "Odoo 18 و Odoo 20 · Odoo.sh" },
     { term: "أدوات البناء", value: "Python · XML" },
     { term: "التأهيل", value: "بكالوريوس صيدلة · دبلومة ITI في تحليل الأعمال والأتمتة" },
-    { term: "المقر", value: "القاهرة، مصر" },
+    { term: "المقر", value: "المنصورة، مصر · متاح للعمل في القاهرة" },
   ],
 
   servicesSection: {
@@ -379,12 +375,12 @@ const ar = {
       stack: ["تحليل الإجراءات", "الأتمتة", "Excel", "الرعاية الصحية"],
     },
     {
-      tag: "مشروع تطبيق كامل",
+      tag: "دراسة حالة تدريبية",
       status: "أكتوبر 2026",
       title: "تطبيق Odoo كامل لمحمصة قهوة متعددة الفروع",
-      client: "Odoo 20 · مخزن رئيسي وفرعان · 9 أدوار للمستخدمين",
+      client: "تدريب وظيفي على Odoo لمدة 30 يومًا، أدّت فيه الإدارة دور العميل · Odoo 20 · مخزن رئيسي وفرعان · 9 أدوار للمستخدمين",
       problem:
-        "لم يكن لدى النشاط نظام محاسبي، ولا رؤية لربح كل فرع. وكان التحميص والخلط وتوريد الفروع والبيع يسير كلٌّ منها بإجراءات يدوية منفصلة.",
+        "في هذه الحالة، لم يكن لدى النشاط نظام محاسبي، ولا رؤية لربح كل فرع. وكان التحميص والخلط وتوريد الفروع والبيع يسير كلٌّ منها بإجراءات يدوية منفصلة.",
       work: [
         "المشتريات: موافقة المالك على كل أمر شراء، وتتبع التشغيلات وتواريخ الصلاحية (FEFO)، والمطابقة الثلاثية، والسداد والتسوية البنكية",
         "التصنيع: أوامر تحميص تحسب نسبة الفاقد، ووصفات خلطات تُفتح تلقائيًا عندما يطلب الفرع خلطة، فلا تُخزَّن أي خلطة مسبقًا",
@@ -393,7 +389,7 @@ const ar = {
         "وثّقتُ الفجوات بين Odoo القياسي وإجراءات العمل، مع حل مقترح لكل فجوة",
       ],
       result:
-        "من تصميم الإجراءات المستهدفة إلى إعداد يعمل من البداية إلى النهاية: الشراء، والتحميص، والخلط، والتوريد، والبيع، وتقرير الربح لكل فرع.",
+        "من تصميم الإجراءات المستهدفة إلى إعداد يعمل من البداية إلى النهاية، عُرض على الإدارة بصفتها العميل: الشراء، والتحميص، والخلط، والتوريد، والبيع، وتقرير الربح لكل فرع.",
       stack: ["Odoo 20", "Purchase", "Manufacturing", "Inventory", "Point of Sale", "Accounting"],
     },
   ],
@@ -408,9 +404,9 @@ const ar = {
   experience: [
     {
       period: "مايو 2026 – الآن",
-      title: "مستشار ومطوّر Odoo",
+      title: "مستشار تطبيق ومطوّر Odoo",
       place: "عمل حر · عن بُعد",
-      text: "أركّز على Odoo منذ مايو 2026: تطبيقات كاملة، وموديولات وقوالب خاصة، وبوابة جملة (B2B) بنيتُها وأتولى صيانتها لصالح BlueBee.",
+      text: "أركّز على Odoo منذ مايو 2026: بوابة جملة (B2B) بموديولات خاصة وقالب مصمم للعربية، بنيتُها وأتولى صيانتها لصالح BlueBee كعمل حر، وتطبيق كامل من البداية إلى النهاية في دراسة حالة تدريبية.",
     },
     {
       period: "أكتوبر 2020 – الآن",

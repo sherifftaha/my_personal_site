@@ -21,10 +21,6 @@ const Hero = () => {
       </div>
 
       <aside className="card overflow-hidden shadow-card" aria-label={h.labelAria}>
-        <div className="flex justify-between border-b border-line bg-tint px-[22px] py-[14px] font-mono text-[12px] tracking-[0.06em] text-body">
-          <span>{h.labelTitle}</span>
-          <span>{h.labelNo}</span>
-        </div>
         <p className="px-[22px] pb-1 pt-5 text-[25px] font-semibold text-ink sm:text-[30px]">
           <span dir="ltr" lang="en">Rx <span className="text-plum">Odoo</span></span>
         </p>
