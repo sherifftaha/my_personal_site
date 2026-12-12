@@ -37,7 +37,7 @@ const en = {
     highlight: "prescribed",
     after: " for how your business works.",
     lead:
-      "I spent years in hospital pharmacy, where a wrong process has real consequences. I bring the same care to Odoo: diagnose first, then configure, then build the custom modules myself.",
+      "Before Odoo, I built the digital tools a hospital department still uses every day, where a wrong process has real consequences. I bring the same care to Odoo: diagnose first, then configure, then build the custom modules myself.",
     primary: "See case studies",
     secondary: "Get in touch",
     labelUse: "Use: requirements → implementation → custom development",
@@ -130,7 +130,7 @@ const en = {
         "Moved department files to an organised cloud archive",
         "Handled day-to-day requests and support for pharmacy staff",
       ],
-      result: "The work led to a formal role as Clinical Pharmacist for Digital Health in October 2026.",
+      result: "The tools are still in daily use in the department.",
       stack: ["Process analysis", "Automation", "Excel", "Healthcare"],
     },
     {
@@ -155,7 +155,7 @@ const en = {
 
   experienceSection: {
     eyebrow: "Experience",
-    title: "From the pharmacy counter to the system behind it.",
+    title: "From inside real operations to the system behind them.",
     lead:
       "Years of working inside real operations taught me to ask how the work is actually done before deciding what the software should do.",
     education: "Education",
@@ -169,21 +169,9 @@ const en = {
     },
     {
       period: "Oct 2020 – Present",
-      title: "Clinical Pharmacist for Digital Health",
+      title: "Digital Health & IT, Pharmacy Department",
       place: "Mansoura University Children's Hospital",
-      text: "Run the pharmacy department's digital work: calculation tools, cloud archiving and day-to-day support. Title formalised in October 2026.",
-    },
-    {
-      period: "Sep 2019 – Oct 2020",
-      title: "Hospital Pharmacist",
-      place: "Mansoura University Children's Hospital",
-      text: "Dispensed medications, reviewed regimens with the clinical team and counselled patients.",
-    },
-    {
-      period: "Jul 2017 – Sep 2019",
-      title: "Community Pharmacist",
-      place: "Al Tarshouby Pharmacy · Al Halawany Pharmacy",
-      text: "Dispensing, patient advice and stock management in busy community pharmacies.",
+      text: "Run the pharmacy department's digital work: calculation tools, cloud archiving and day-to-day support.",
     },
   ],
   education: [
@@ -278,7 +266,7 @@ const ar = {
     highlight: "موصوفٌ بدقة",
     after: " لطريقة عمل شركتك.",
     lead:
-      "عملتُ سنوات في صيدلة المستشفيات، حيث يكون لأي خطأ في الإجراءات عواقب حقيقية. وأنقل الدقة نفسها إلى Odoo: أشخّص أولًا، ثم أضبط النظام، ثم أبني الموديولات الخاصة بنفسي.",
+      "قبل Odoo بنيتُ الأدوات الرقمية التي يعتمد عليها قسم في مستشفى حتى اليوم، حيث يكون لأي خطأ في الإجراءات عواقب حقيقية. وأنقل الدقة نفسها إلى Odoo: أشخّص أولًا، ثم أضبط النظام، ثم أبني الموديولات الخاصة بنفسي.",
     primary: "اطّلع على دراسات الحالة",
     secondary: "تواصل معي",
     labelUse: "الاستخدام: تحليل المتطلبات ← التطبيق ← التطوير الخاص",
@@ -371,7 +359,7 @@ const ar = {
         "نقلتُ ملفات القسم إلى أرشيف سحابي منظم",
         "تولّيتُ الطلبات اليومية ودعم فريق الصيدلة",
       ],
-      result: "أدى هذا العمل إلى تعييني رسميًا صيدليًا إكلينيكيًا للصحة الرقمية في أكتوبر 2026.",
+      result: "الأدوات مستخدمة يوميًا في القسم حتى الآن.",
       stack: ["تحليل الإجراءات", "الأتمتة", "Excel", "الرعاية الصحية"],
     },
     {
@@ -396,7 +384,7 @@ const ar = {
 
   experienceSection: {
     eyebrow: "الخبرة",
-    title: "من الصيدلية إلى النظام الذي يقف خلفها.",
+    title: "من داخل التشغيل الحقيقي إلى النظام الذي يديره.",
     lead:
       "علّمتني سنوات العمل داخل تشغيل حقيقي أن أسأل كيف يُنجَز العمل فعلًا، قبل أن أقرر ما يجب أن يفعله البرنامج.",
     education: "التعليم",
@@ -410,21 +398,9 @@ const ar = {
     },
     {
       period: "أكتوبر 2020 – الآن",
-      title: "صيدلي إكلينيكي للصحة الرقمية",
+      title: "الصحة الرقمية وتقنية المعلومات، قسم الصيدلة",
       place: "مستشفى الأطفال الجامعي، جامعة المنصورة",
-      text: "أتولى العمل الرقمي لقسم الصيدلة: أدوات الحساب، والأرشفة السحابية، والدعم اليومي. صدر المسمى الوظيفي رسميًا في أكتوبر 2026.",
-    },
-    {
-      period: "سبتمبر 2019 – أكتوبر 2020",
-      title: "صيدلي مستشفى",
-      place: "مستشفى الأطفال الجامعي، جامعة المنصورة",
-      text: "صرف الأدوية، ومراجعة الخطط العلاجية مع الفريق الطبي، وإرشاد المرضى.",
-    },
-    {
-      period: "يوليو 2017 – سبتمبر 2019",
-      title: "صيدلي مجتمعي",
-      place: "صيدلية الطرشوبي · صيدلية الحلواني",
-      text: "صرف الأدوية، وإرشاد المرضى، وإدارة المخزون في صيدليات مزدحمة.",
+      text: "أتولى العمل الرقمي لقسم الصيدلة: أدوات الحساب، والأرشفة السحابية، والدعم اليومي.",
     },
   ],
   education: [
