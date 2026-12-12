@@ -1,15 +1,11 @@
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
-import { content, profile } from "../data";
+import { profile } from "../data";
 import { useLang } from "../i18n";
 
-const EMAILJS = {
-  service: "service_9on1k5r",
-  template: "template_u6g7kqw",
-  publicKey: "WGAYBiKP9h1P3dIsC",
-};
-
-const empty = { name: "", email: "", message: "" };
+// Netlify Forms: the same form is declared statically in index.html so Netlify detects it at deploy time.
+const FORM_NAME = "contact";
+const empty = { name: "", email: "", message: "", "bot-field": "" };
+const encode = (data) => new URLSearchParams(data).toString();
 const inputClass =
   "mt-2 w-full rounded-[10px] border border-line bg-white px-4 py-3 text-[16px] text-ink placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-mint";
 
@@ -28,19 +24,13 @@ const Contact = () => {
     event.preventDefault();
     setStatus("sending");
     try {
-      await emailjs.send(
-        EMAILJS.service,
-        EMAILJS.template,
-        {
-          from_name: form.name,
-          to_name: content.en.name,
-          from_email: form.email,
-          to_email: profile.email,
-          // Tell Sherif which version of the site the message came from.
-          message: lang === "ar" ? `[AR] ${form.message}` : form.message,
-        },
-        EMAILJS.publicKey
-      );
+      const response = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        // "language" tells Sherif which version of the site the message came from.
+        body: encode({ "form-name": FORM_NAME, ...form, language: lang }),
+      });
+      if (!response.ok) throw new Error(`Form submission failed: ${response.status}`);
       setForm(empty);
       setStatus("sent");
     } catch (error) {
@@ -93,7 +83,22 @@ const Contact = () => {
           ) : null}
         </div>
 
-        <form onSubmit={handleSubmit} className="rounded-2xl border border-line bg-paper p-5 sm:p-8">
+        <form
+          name={FORM_NAME}
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          onSubmit={handleSubmit}
+          className="rounded-2xl border border-line bg-paper p-5 sm:p-8"
+        >
+          <input type="hidden" name="form-name" value={FORM_NAME} />
+          <input type="hidden" name="language" value={lang} />
+          <p className="hidden" aria-hidden="true">
+            <label>
+              Leave this field empty
+              <input name="bot-field" tabIndex={-1} autoComplete="off" value={form["bot-field"]} onChange={handleChange} />
+            </label>
+          </p>
           <label className="block text-[15px] font-medium text-ink">
             {c.name}
             <input type="text" name="name" required autoComplete="name" value={form.name} onChange={handleChange} className={inputClass} />
