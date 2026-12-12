@@ -13,7 +13,7 @@ const en = {
   meta: {
     title: "Sherif Taha | Odoo Functional Consultant & Developer",
     description:
-      "Sherif Taha is an Odoo functional consultant and developer with a pharmacy background. Requirements analysis, Odoo implementation and custom module development.",
+      "Sherif Taha is an Odoo functional consultant and developer. Requirements analysis, Odoo implementation and custom module development.",
   },
   name: "Sherif Taha",
   role: "Odoo Functional Consultant & Developer",
@@ -47,7 +47,7 @@ const en = {
     { term: "Role", value: "Functional Consultant & Developer" },
     { term: "Versions", value: "Odoo 18 & 20, Odoo.sh" },
     { term: "Builds with", value: "Python, XML" },
-    { term: "Training", value: "B.Pharm · ITI diploma in BA & automation" },
+    { term: "Training", value: "ITI diploma in business analysis & automation" },
     { term: "Location", value: "Mansoura, Egypt · open to work in Cairo" },
   ],
 
@@ -242,7 +242,7 @@ const ar = {
   meta: {
     title: "شريف طه | مستشار تطبيق ومطوّر Odoo",
     description:
-      "شريف طه مستشار تطبيق ومطوّر Odoo بخلفية في الصيدلة: تحليل المتطلبات، وتطبيق Odoo، وتطوير الموديولات الخاصة.",
+      "شريف طه مستشار تطبيق ومطوّر Odoo: تحليل المتطلبات، وتطبيق Odoo، وتطوير الموديولات الخاصة.",
   },
   name: "شريف طه",
   role: "مستشار تطبيق ومطوّر Odoo",
@@ -276,7 +276,7 @@ const ar = {
     { term: "الدور", value: "مستشار تطبيق ومطوّر" },
     { term: "الإصدارات", value: "Odoo 18 و Odoo 20 · Odoo.sh" },
     { term: "أدوات البناء", value: "Python · XML" },
-    { term: "التأهيل", value: "بكالوريوس صيدلة · دبلومة ITI في تحليل الأعمال والأتمتة" },
+    { term: "التأهيل", value: "دبلومة ITI في تحليل الأعمال والأتمتة" },
     { term: "المقر", value: "المنصورة، مصر · متاح للعمل في القاهرة" },
   ],
 
